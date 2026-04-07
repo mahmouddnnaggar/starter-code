@@ -1,0 +1,73 @@
+/* ^ desktop first approach: from large to small */
+/* ^ bootstrap breakpoints: 1200px => 992px => 768px => 576px */
+
+@media screen and (max-width: 1500px) {
+  .main-title h2 {
+    font-size: 90px;
+  }
+
+  .main-title p {
+    font-size: 30px;
+  }
+}
+
+@media screen and (max-width: 1200px) {
+  .main-title h2 {
+    font-size: 60px;
+  }
+
+  .main-title p {
+    font-size: 25px;
+  }
+}
+
+@media screen and (max-width: 992px) {
+  .main-title h2 {
+    font-size: 40px;
+  }
+
+  .main-title h2 {
+    font-size: 18px;
+  }
+
+  .about-section .content {
+    flex-wrap: wrap;
+  }
+
+  .about-section .content .text {
+    width: 100%;
+  }
+
+  .summery-section .cards .card {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .about-section .counters {
+    flex-wrap: wrap;
+  }
+
+  .about-section .counters .counter {
+    width: calc((100% - 20px) / 2);
+  }
+
+  .about-section .counters .counter:last-of-type {
+    border-right: 1px solid #aaa;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  :root {
+    font-size: 10px;
+  }
+
+  .about-section .container .counters .counter {
+    width: 100%;
+    border: none;
+  }
+
+  .about-section .container .counters {
+    gap: 40px;
+  }
+}
